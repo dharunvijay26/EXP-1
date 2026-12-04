@@ -108,8 +108,10 @@ According to KVL, **Vs = VR1 + VR2 + VR3**.
 
 Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
 
-<img width="960" height="1280" alt="KCLCAL1" src="https://github.com/user-attachments/assets/c7d378e1-9434-4df8-b44f-ce2e119bb6c7" />
-<img width="960" height="1280" alt="KCLCAL2" src="https://github.com/user-attachments/assets/4ce7e460-973e-427e-8cba-5255d6399173" />
+<img width="960" height="1280" alt="KVLCAL1" src="https://github.com/user-attachments/assets/29c8ab4e-c64b-4f43-803e-5abdc5ec8f08" />
+<img width="1204" height="1280" alt="KVLCAL2" src="https://github.com/user-attachments/assets/d0a6467e-18af-4468-82ff-7da204de3633" />
+
+
 
 
 
@@ -126,7 +128,8 @@ Substitute the observed values and verify that the total current entering the no
 
 
 
-**Figure 6:** KCL calculation
+**Figure 6:** KCL 
+
 TABULATION:
 <img width="1280" height="581" alt="T1" src="https://github.com/user-attachments/assets/1ea84eca-6a25-483a-bff5-db37c1c0cd11" />
 <img width="1280" height="375" alt="T2" src="https://github.com/user-attachments/assets/7e945c1b-e0c0-4331-b4b8-fdd8c10ab5ac" />
