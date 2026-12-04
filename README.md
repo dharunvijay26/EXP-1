@@ -97,7 +97,7 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 | S. No. | Supply voltage Vs (V) | Total current It (A) | Branch current I1 (A) | Branch current I2 (A) | Branch current I3 (A) | I1 + I2 + I3 (A) |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Theoritical 52.63 |3.89 | 1.48| 1.85| |0.56 | 0|
+| Theoritical |52.63 | 3.89| 1.48|1.85 |0.56 | 0|
 | Practical |52.6 |3.16 |1.58 |1.05 |0.53 | 0|
 
 ## CALCULATIONS
